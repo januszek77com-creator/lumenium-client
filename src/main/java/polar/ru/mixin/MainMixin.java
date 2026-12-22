@@ -9,7 +9,7 @@ import polar.ru.polar;
 
 @Mixin(Main.class)
 public class MainMixin {
-   @Inject(method = "main([Ljava/lang/String;)V", at = @At("HEAD"))
+   @Inject(method = "main([Ljava/lang/String;)V", remap = false, at = @At("HEAD"))
    private static void onMain(String[] args, CallbackInfo ci) {
       if (polar.INSTANCE.isServer) {
          try {
