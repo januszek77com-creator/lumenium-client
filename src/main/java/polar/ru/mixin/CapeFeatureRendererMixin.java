@@ -74,7 +74,7 @@ public abstract class CapeFeatureRendererMixin extends class_3887<class_10055, c
                   }
 
                   class_4588 vertexConsumer = vertexConsumers.getBuffer(class_1921.method_23572(CustomCape.CAPE_TEXTURE));
-                  ((class_591)this.method_17165()).method_64254(this.field_53206);
+                  ((class_591)(Object)this.method_17165()).method_64254(this.field_53206);
                   this.field_53206.method_17087(playerState);
                   this.field_53206.method_60879(matrices, vertexConsumer, light, class_4608.field_21444);
                   matrices.method_22909();

@@ -23,12 +23,12 @@ import polar.ru.client.modules.impl.render.ShaderEsp;
 public abstract class EntityMixin implements QClient {
    @ModifyExpressionValue(method = "method_5784", at = @At(value = "INVOKE", target = "Lnet/minecraft/class_1297;method_65038()Z"))
    private boolean fixFallDistanceCalculation(boolean original) {
-      return (Object)this == mc.field_1724 ? false : original;
+      return (Object)(Object)this == mc.field_1724 ? false : original;
    }
 
    @Inject(method = "method_5697", at = @At("HEAD"), cancellable = true)
    public void pushAwayFrom(CallbackInfo ci) {
-      if ((Object)this == mc.field_1724 && ModuleClass.INSTANCE != null) {
+      if ((Object)(Object)this == mc.field_1724 && ModuleClass.INSTANCE != null) {
          NoPush noPush = ModuleClass.noPush;
          if (noPush != null && noPush.isEnable() && noPush.getCollisionList().is("Players")) {
             ci.cancel();
@@ -38,7 +38,7 @@ public abstract class EntityMixin implements QClient {
 
    @Inject(method = "method_5675", at = @At("RETURN"), cancellable = true)
    public void isPushedByFluids(CallbackInfoReturnable<Boolean> ci) {
-      if ((Object)this == mc.field_1724 && ModuleClass.INSTANCE != null) {
+      if ((Object)(Object)this == mc.field_1724 && ModuleClass.INSTANCE != null) {
          NoPush noPush = ModuleClass.noPush;
          if (noPush != null && noPush.isEnable() && noPush.getCollisionList().is("Water")) {
             ci.setReturnValue(false);
@@ -83,7 +83,7 @@ public abstract class EntityMixin implements QClient {
 
    @Inject(method = "method_5756", at = @At("HEAD"), cancellable = true)
    private void polar$allowSeeInvisibles(class_1657 player, CallbackInfoReturnable<Boolean> cir) {
-      if (this instanceof class_1657 target && ModuleClass.INSTANCE != null) {
+      if ((Object)this instanceof class_1657 target && ModuleClass.INSTANCE != null) {
          SeeInvisibles seeInvisibles = ModuleClass.seeInvisibles;
          if (seeInvisibles != null && seeInvisibles.shouldRenderInvisible(target)) {
             cir.setReturnValue(false);
@@ -93,7 +93,7 @@ public abstract class EntityMixin implements QClient {
 
    @Inject(method = "method_5871", at = @At("RETURN"), cancellable = true)
    private void polar$hitboxMargin(CallbackInfoReturnable<Float> cir) {
-      if (this != mc.field_1724 && ModuleClass.INSTANCE != null) {
+      if ((Object)this != mc.field_1724 && ModuleClass.INSTANCE != null) {
          Hitbox hitbox = ModuleClass.hitbox;
          if (hitbox != null && hitbox.isEnable()) {
             class_1297 self = (class_1297)(Object)this;

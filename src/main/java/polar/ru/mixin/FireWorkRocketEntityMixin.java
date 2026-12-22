@@ -32,7 +32,7 @@ public abstract class FireWorkRocketEntityMixin extends class_1676 {
 
    @Inject(method = "method_5773", at = @At("HEAD"))
    public void tick(CallbackInfo ci) {
-      new EventFireWork((class_1671)this).call();
+      new EventFireWork((class_1671)(Object)this).call();
       class_310 mc = class_310.method_1551();
       ElytraBoost elytraBoost = ElytraBoost.INSTANCE;
       if (mc != null && mc.field_1724 != null && elytraBoost != null && elytraBoost.isEnable()) {

@@ -13,7 +13,7 @@ import polar.ru.client.modules.impl.render.SatelliteFeatureRenderer;
 public abstract class PlayerEntityRendererMixin {
    @Inject(method = "<init>", at = @At("TAIL"))
    private void polar$addShoulderPetFeature(class_5618 context, boolean slim, CallbackInfo ci) {
-      class_3883 rendererContext = (class_3883)this;
+      class_3883 rendererContext = (class_3883)(Object)this;
       ((LivingEntityRendererAccessor)this).polar$addFeature(new SatelliteFeatureRenderer(rendererContext, context));
    }
 }

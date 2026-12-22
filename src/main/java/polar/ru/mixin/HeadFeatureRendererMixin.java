@@ -37,11 +37,11 @@ public abstract class HeadFeatureRendererMixin<S extends class_10042, M extends 
                   callbackInfo.cancel();
                } else {
                   if (ChinaHat.INSTANCE != null) {
-                     ChinaHat.INSTANCE.renderChinaHat(arg, arg2, var10, (class_3882)this.method_17165());
+                     ChinaHat.INSTANCE.renderChinaHat(arg, arg2, var10, (class_3882)(Object)this.method_17165());
                   }
 
                   if (Crown.INSTANCE != null) {
-                     Crown.INSTANCE.renderCrown(arg, arg2, var10, (class_3882)this.method_17165());
+                     Crown.INSTANCE.renderCrown(arg, arg2, var10, (class_3882)(Object)this.method_17165());
                   }
                }
             }

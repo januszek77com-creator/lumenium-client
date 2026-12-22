@@ -13,7 +13,7 @@ public abstract class FramebufferMixin {
    @Inject(method = "method_1235", at = @At("HEAD"), cancellable = true)
    private void polar$redirectHandsMainTarget(boolean setViewport, CallbackInfo ci) {
       class_310 client = class_310.method_1551();
-      if (this == client.method_1522() && ShaderHandsRenderer.getInstance().redirectMainWrite(setViewport)) {
+      if ((Object)this == client.method_1522() && ShaderHandsRenderer.getInstance().redirectMainWrite(setViewport)) {
          ci.cancel();
       }
    }
