@@ -66,7 +66,7 @@ public class WaterSplashEmitterParticle extends class_4003 {
    }
 
    public static final class Factory implements class_707<class_2400> {
-      public class_703 createParticle(
+      public class_703 method_3090(
          class_2400 parameters, class_638 world, double x, double y, double z, double velocityX, double velocityY, double velocityZ
       ) {
          return new WaterSplashEmitterParticle(world, x, y, z, velocityX, velocityY, velocityZ);

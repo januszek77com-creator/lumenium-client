@@ -343,7 +343,7 @@ public class DiscordRpc extends Module {
             }
          }
 
-         if (var7.isDone() && var7.getNow(0) == 4004) {
+         if (var7.isDone() && java.util.Objects.equals(var7.getNow(0), 4004)) {
             this.authFailed = true;
          }
       } catch (InterruptedException var28) {
@@ -547,7 +547,7 @@ public class DiscordRpc extends Module {
             var2.add(var8 + "/app/com.discordapp.Discord");
          }
 
-         for (String var10 : var2) {
+         for (String var10 : (Iterable<String>)var2) {
             var1.add(var10 + "/discord-ipc-" + var0);
          }
 

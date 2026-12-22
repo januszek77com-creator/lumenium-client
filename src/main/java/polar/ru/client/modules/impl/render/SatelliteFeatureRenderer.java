@@ -24,7 +24,7 @@ public class SatelliteFeatureRenderer extends class_3887<class_10055, class_591>
       this.model = new class_7308(rendererContext.method_32167(class_5602.field_38455));
    }
 
-   public void render(class_4587 matrices, class_4597 vertexConsumers, int light, class_10055 playerState, float yawDegrees, float pitch) {
+   public void method_4199(class_4587 matrices, class_4597 vertexConsumers, int light, class_10055 playerState, float yawDegrees, float pitch) {
       matrices.method_22903();
       float baseY = playerState.field_53410 ? -1.3F : -1.5F;
       float idleBob = 0.0F;

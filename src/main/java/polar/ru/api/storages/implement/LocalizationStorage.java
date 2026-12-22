@@ -135,6 +135,7 @@ public class LocalizationStorage {
          String result = switch (this.language) {
             case ENGLISH -> (String)this.en.getOrDefault(key, this.fallbackEnglish(key));
             case POLISH -> (String)this.uk.getOrDefault(key, this.fallbackUkrainian(key));
+            default -> key;
          };
          this.translateCache.put(key, result);
          return result;
@@ -157,6 +158,7 @@ public class LocalizationStorage {
          String result = switch (this.language) {
             case ENGLISH -> (String)this.moduleDescEn.getOrDefault(description, description);
             case POLISH -> (String)this.moduleDescUk.getOrDefault(description, description);
+            default -> description;
          };
          this.moduleDescCache.put(description, result);
          return result;

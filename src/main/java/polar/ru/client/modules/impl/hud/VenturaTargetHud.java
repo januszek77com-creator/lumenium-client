@@ -155,7 +155,7 @@ public final class VenturaTargetHud extends Module {
                float var16 = var15 + 5.0F;
                float var17 = var10 + (var7 - 16.0F) / 2.0F - 1.0F;
 
-               for (class_1799 var19 : var6) {
+               for (class_1799 var19 : (Iterable<class_1799>)var6) {
                   var2.method_22903();
                   var2.method_46416(var16, var17, 0.0F);
                   var1.getContext().method_51427(var19, 0, 0);

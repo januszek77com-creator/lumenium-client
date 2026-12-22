@@ -39,7 +39,7 @@ public class BlitzRota extends RotationsSystem implements QClient {
             class_1309 var10 = var0.target;
             double var11 = Double.MAX_VALUE;
             if (var6 != null) {
-               for (class_1309 var14 : var6) {
+               for (class_1309 var14 : (Iterable<class_1309>)var6) {
                   double var15 = var3.method_1022(closest(var14.method_5829(), var3));
                   if (var14 == var10) {
                      var11 = var15;

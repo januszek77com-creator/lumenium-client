@@ -397,11 +397,11 @@ public final class CrystalAura extends Module {
                }
             }
 
-            Comparator var20 = Comparator.comparingDouble(var1x -> var1.method_5707(class_243.method_24953(var1x.method_10084())));
+            Comparator<class_2338> var20 = Comparator.<class_2338>comparingDouble(var1x -> var1.method_5707(class_243.method_24953(var1x.method_10084())));
             var11.sort(var20);
             var12.sort(var20);
             if (var2 != -1) {
-               for (class_2338 var23 : var11) {
+               for (class_2338 var23 : (Iterable<class_2338>)var11) {
                   class_3965 var25 = this.crystalHit(var23, var5);
                   if (var25 != null) {
                      this.rotateTo(this.crystalAim);
@@ -422,7 +422,7 @@ public final class CrystalAura extends Module {
             if (var3 != -1 && !var12.isEmpty()) {
                int var22 = 0;
 
-               for (class_2338 var26 : var12) {
+               for (class_2338 var26 : (Iterable<class_2338>)var12) {
                   if (++var22 > 12) {
                      break;
                   }
