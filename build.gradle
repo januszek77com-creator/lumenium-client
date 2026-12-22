@@ -1,0 +1,25 @@
+plugins {
+    id 'fabric-loom' version '1.10-SNAPSHOT'
+}
+
+version = '1.0.169'
+group = 'polar.ru'
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    // Kod uzywa nazw intermediary (class_310, method_...), wiec takie sa tez mapowania
+    mappings "net.fabricmc:intermediary:${minecraft_version}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
+    include(implementation("net.java.dev.jna:jna:5.15.0"))
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+    options.compilerArgs += ['-Xmaxerrs', '5000']
+}

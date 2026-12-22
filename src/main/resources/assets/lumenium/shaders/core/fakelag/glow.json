@@ -1,0 +1,13 @@
+{
+  "vertex": "lumenium:core/fakelag/fullscreen",
+  "fragment": "lumenium:core/fakelag/glow",
+  "samplers": [
+    { "name": "Sampler0" },
+    { "name": "Sampler1" }
+  ],
+  "uniforms": [
+    { "name": "GlowColor", "type": "float", "count": 4, "values": [1.0, 1.0, 1.0, 1.0] },
+    { "name": "Params", "type": "float", "count": 4, "values": [1.25, 1.64, 0.0, 0.0] },
+    { "name": "Neon", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.08] }
+  ]
+}

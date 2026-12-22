@@ -1,0 +1,170 @@
+{
+  "client_first": {
+    "sounds": [
+      {
+        "name": "lumenium:first",
+        "stream": false
+      }
+    ]
+  },
+  "client_second": {
+    "sounds": [
+      {
+        "name": "lumenium:second",
+        "stream": false
+      }
+    ]
+  },
+  "client_third": {
+    "sounds": [
+      {
+        "name": "lumenium:third",
+        "stream": false
+      }
+    ]
+  },
+  "client_fourth": {
+    "sounds": [
+      {
+        "name": "lumenium:fourth",
+        "stream": false
+      }
+    ]
+  },
+  "client_fifth": {
+    "sounds": [
+      {
+        "name": "lumenium:fifth",
+        "stream": false
+      }
+    ]
+  },
+  "client_sixth": {
+    "sounds": [
+      {
+        "name": "lumenium:sixth",
+        "stream": false
+      }
+    ]
+  },
+  "client_opengui": {
+    "sounds": [
+      {
+        "name": "lumenium:opengui",
+        "stream": false
+      }
+    ]
+  },
+  "client_closegui": {
+    "sounds": [
+      {
+        "name": "lumenium:closegui",
+        "stream": false
+      }
+    ]
+  },
+  "kill_1": {
+    "sounds": [
+      {
+        "name": "lumenium:kill_1",
+        "stream": false
+      }
+    ]
+  },
+  "kill_2": {
+    "sounds": [
+      {
+        "name": "lumenium:kill_2",
+        "stream": false
+      }
+    ]
+  },
+  "kill_3": {
+    "sounds": [
+      {
+        "name": "lumenium:kill_3",
+        "stream": false
+      }
+    ]
+  },
+  "kill_4": {
+    "sounds": [
+      {
+        "name": "lumenium:kill_4",
+        "stream": false
+      }
+    ]
+  },
+  "kill_5": {
+    "sounds": [
+      {
+        "name": "lumenium:kill_5",
+        "stream": false
+      }
+    ]
+  },
+  "kill_6": {
+    "sounds": [
+      {
+        "name": "lumenium:kill_6",
+        "stream": false
+      }
+    ]
+  },
+  "kill_7": {
+    "sounds": [
+      {
+        "name": "lumenium:kill_7",
+        "stream": false
+      }
+    ]
+  },
+  "hit_1": {
+    "sounds": [
+      {
+        "name": "lumenium:hit_1",
+        "stream": false
+      }
+    ]
+  },
+  "hit_2": {
+    "sounds": [
+      {
+        "name": "lumenium:hit_2",
+        "stream": false
+      }
+    ]
+  },
+  "hit_3": {
+    "sounds": [
+      {
+        "name": "lumenium:hit_3",
+        "stream": false
+      }
+    ]
+  },
+  "hit_4": {
+    "sounds": [
+      {
+        "name": "lumenium:hit_4",
+        "stream": false
+      }
+    ]
+  },
+  "hit_5": {
+    "sounds": [
+      {
+        "name": "lumenium:hit_5",
+        "stream": false
+      }
+    ]
+  },
+  "hit_6": {
+    "sounds": [
+      {
+        "name": "lumenium:hit_6",
+        "stream": false
+      }
+    ]
+  }
+}
