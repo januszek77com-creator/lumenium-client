@@ -13,7 +13,7 @@ import polar.ru.client.modules.impl.render.SwingAnimations;
 public abstract class LivingEntityMixin {
    @Inject(method = "method_6028", at = @At("HEAD"), cancellable = true)
    private void onGetHandSwingDuration(CallbackInfoReturnable<Integer> cir) {
-      if (this == class_310.method_1551().field_1724 && ModuleClass.INSTANCE != null) {
+      if ((Object)this == class_310.method_1551().field_1724 && ModuleClass.INSTANCE != null) {
          SwingAnimations tweaks = ModuleClass.swingAnimations;
          if (tweaks != null && tweaks.isEnable() && tweaks.hmiEnable.isState()) {
             cir.setReturnValue(Math.max(1, Math.round(6.0F / tweaks.hmiSwingSpeed.get())));

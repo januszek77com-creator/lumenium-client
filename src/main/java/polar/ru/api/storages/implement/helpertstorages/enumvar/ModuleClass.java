@@ -34,7 +34,6 @@ public class ModuleClass extends GlobalObject<Module> implements ModuleRewords {
          autoSwap,
          autoTool,
          autoTotem,
-         blockesp,
          blockOverlay,
          chams,
          clientSounds,

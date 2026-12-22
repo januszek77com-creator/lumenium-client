@@ -34,7 +34,7 @@ public final class RealisticChams {
    public static void render(Event3DRender var0, class_1657 var1) {
       class_310 var2 = class_310.method_1551();
       if (var2 != null && var2.field_1687 != null && var1 != null) {
-         if (var1 instanceof class_742 && var2.method_1561().method_3953(var1) instanceof class_1007 var4) {
+         if (var1 instanceof class_742 && (Object)var2.method_1561().method_3953(var1) instanceof class_1007 var4) {
             float var5 = var0.getTickDelta();
             class_4587 var6 = var0.getMatrices();
             class_4184 var7 = var0.getCamera();

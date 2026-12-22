@@ -18,12 +18,12 @@ import polar.ru.api.utils.network.NetworkUtils;
 public abstract class ClientConnectionMixin {
    @Inject(method = "channelActive(Lio/netty/channel/ChannelHandlerContext;)V", remap = false, at = @At("TAIL"))
    public void polar$onChannelActive(ChannelHandlerContext channelHandlerContext, CallbackInfo ci) throws Exception {
-      NetworkUtils.setCurrentConnection((class_2535)this);
+      NetworkUtils.setCurrentConnection((class_2535)(Object)this);
    }
 
    @Inject(method = "channelInactive(Lio/netty/channel/ChannelHandlerContext;)V", remap = false, at = @At("TAIL"))
    public void polar$onChannelInactive(ChannelHandlerContext channelHandlerContext, CallbackInfo ci) {
-      NetworkUtils.clearCurrentConnection((class_2535)this);
+      NetworkUtils.clearCurrentConnection((class_2535)(Object)this);
 
       try {
          NetworkUtils.clearSilentPackets();

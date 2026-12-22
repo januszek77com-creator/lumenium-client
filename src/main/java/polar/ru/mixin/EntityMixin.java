@@ -23,12 +23,12 @@ import polar.ru.client.modules.impl.render.ShaderEsp;
 public abstract class EntityMixin implements QClient {
    @ModifyExpressionValue(method = "method_5784", at = @At(value = "INVOKE", target = "Lnet/minecraft/class_1297;method_65038()Z"))
    private boolean fixFallDistanceCalculation(boolean original) {
-      return this == mc.field_1724 ? false : original;
+      return (Object)this == mc.field_1724 ? false : original;
    }
 
    @Inject(method = "method_5697", at = @At("HEAD"), cancellable = true)
    public void pushAwayFrom(CallbackInfo ci) {
-      if (this == mc.field_1724 && ModuleClass.INSTANCE != null) {
+      if ((Object)this == mc.field_1724 && ModuleClass.INSTANCE != null) {
          NoPush noPush = ModuleClass.noPush;
          if (noPush != null && noPush.isEnable() && noPush.getCollisionList().is("Players")) {
             ci.cancel();
@@ -38,7 +38,7 @@ public abstract class EntityMixin implements QClient {
 
    @Inject(method = "method_5675", at = @At("RETURN"), cancellable = true)
    public void isPushedByFluids(CallbackInfoReturnable<Boolean> ci) {
-      if (this == mc.field_1724 && ModuleClass.INSTANCE != null) {
+      if ((Object)this == mc.field_1724 && ModuleClass.INSTANCE != null) {
          NoPush noPush = ModuleClass.noPush;
          if (noPush != null && noPush.isEnable() && noPush.getCollisionList().is("Water")) {
             ci.setReturnValue(false);
@@ -48,7 +48,7 @@ public abstract class EntityMixin implements QClient {
 
    @Inject(method = "method_5724", at = @At("TAIL"), require = 0)
    private void onVelocity(float speed, class_243 movementInput, CallbackInfo ci) {
-      class_1297 me = (class_1297)this;
+      class_1297 me = (class_1297)(Object)this;
       class_310 client = class_310.method_1551();
       if (client.field_1724 != null && me.method_5628() == client.field_1724.method_5628()) {
          new EventOnMovePost(speed, movementInput).call();
@@ -59,13 +59,13 @@ public abstract class EntityMixin implements QClient {
    private void polar$getTeamColorValue(CallbackInfoReturnable<Integer> cir) {
       if (ModuleClass.INSTANCE != null) {
          GlowEsp glowEsp = ModuleClass.glowEsp;
-         if (glowEsp != null && glowEsp.isEnable() && glowEsp.shouldGlow((class_1297)this)) {
+         if (glowEsp != null && glowEsp.isEnable() && glowEsp.shouldGlow((class_1297)(Object)this)) {
             cir.setReturnValue(glowEsp.getGlowColor() & 16777215);
             return;
          }
 
          ShaderEsp shaderEsp = ModuleClass.shaderEsp;
-         if (shaderEsp != null && shaderEsp.shouldOutline((class_1297)this)) {
+         if (shaderEsp != null && shaderEsp.shouldOutline((class_1297)(Object)this)) {
             cir.setReturnValue(shaderEsp.getOutlineColor());
          }
       }
@@ -75,7 +75,7 @@ public abstract class EntityMixin implements QClient {
    private void polar$glowEsp(CallbackInfoReturnable<Boolean> cir) {
       if (ModuleClass.INSTANCE != null) {
          GlowEsp glowEsp = ModuleClass.glowEsp;
-         if (glowEsp != null && glowEsp.isEnable() && glowEsp.shouldGlow((class_1297)this)) {
+         if (glowEsp != null && glowEsp.isEnable() && glowEsp.shouldGlow((class_1297)(Object)this)) {
             cir.setReturnValue(true);
          }
       }
@@ -96,7 +96,7 @@ public abstract class EntityMixin implements QClient {
       if (this != mc.field_1724 && ModuleClass.INSTANCE != null) {
          Hitbox hitbox = ModuleClass.hitbox;
          if (hitbox != null && hitbox.isEnable()) {
-            class_1297 self = (class_1297)this;
+            class_1297 self = (class_1297)(Object)this;
             if (self.method_5805()) {
                float extra = hitbox.getExtraMargin(self);
                if (extra > 0.0F) {

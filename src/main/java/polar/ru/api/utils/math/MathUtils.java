@@ -142,17 +142,17 @@ public class MathUtils implements QClient {
       double end = target.doubleValue();
       double result = start + step * (end - start);
       if (input instanceof Integer) {
-         return (T)(int)Math.round(result);
+         return (T)(Integer)(int)Math.round(result);
       } else if (input instanceof Double) {
-         return (T)result;
+         return (T)(Double)result;
       } else if (input instanceof Float) {
-         return (T)(float)result;
+         return (T)(Float)(float)result;
       } else if (input instanceof Long) {
-         return (T)Math.round(result);
+         return (T)(Long)Math.round(result);
       } else if (input instanceof Short) {
-         return (T)(short)Math.round(result);
+         return (T)(Short)(short)Math.round(result);
       } else if (input instanceof Byte) {
-         return (T)(byte)Math.round(result);
+         return (T)(Byte)(byte)Math.round(result);
       } else {
          throw new IllegalArgumentException("Unsupported type: " + input.getClass().getSimpleName());
       }
